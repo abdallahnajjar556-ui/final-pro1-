@@ -1,0 +1,666 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero {
+  margin: 0 auto;
+  width: 90%;
+}
+
+.container {
+  margin: 0 auto;
+  width: 90%;
+  padding: 10px;
+}
+
+/* القسم الاول */
+header {
+  .container {
+    background-color: #F3F6FA;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: large;
+    gap: 15px;
+
+    .menu {
+      width: 50px;
+      height: 50px;
+      background-color: #0070FA;
+      border-radius: 50px;
+      text-align: center;
+      padding: 12px 0;
+      display: none;
+      position: relative;
+      z-index: 9999;
+      cursor: pointer;
+
+      .mobailnav {
+        position: absolute;
+        z-index: 9999;
+        right: 0;
+        top: 35px;
+        background-color: #c7d2fe;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 1);
+        padding: 10px;
+        min-width: 150px;
+        display: none;
+
+        a {
+          display: block;
+          padding: 10px;
+          text-decoration: none;
+          color: #16215B;
+          border-radius: 10px;
+        }
+      }
+    }
+
+    .logo {
+      border-radius: 40px;
+      position: relative;
+
+      .brand2 {
+        color: #3B92FC;
+        position: absolute;
+        top: -1rem;
+        right: -10px;
+      }
+    }
+
+    nav {
+      background-color: #FDFEFF;
+      border-radius: 50px;
+      padding: 15px;
+
+      a {
+        text-decoration: none;
+        padding: 10px;
+        color: #16215B;
+
+        &.active {
+          border-radius: 50px;
+          background-color: #0070FA;
+
+        }
+
+        &:hover {
+          color: orangered;
+        }
+      }
+
+    }
+
+    .btn {
+      border-radius: 50px;
+      border: none;
+      background-color: #0070FA;
+      padding: 15px;
+      font-size: 16px;
+      font-weight: 600;
+      transition: .5s;
+
+      &:hover {
+        transition: .5s;
+        transform: scale(1.08);
+        box-shadow: 0 10px 25px rgba(50, 15, 177, 0.3);
+      }
+
+    }
+
+  }
+}
+
+/* نهاية القسم الاول  */
+/* بداية القسم الثاني */
+@font-face {
+  font-family: Rebo;
+  src: url(./font/ESRebondGrotesqueTRIAL-Medium-BF6618904088566.otf);
+}
+
+main {
+  .container {
+    background-color: #16215B;
+    color: #DBECFF;
+    border-radius: 30px;
+    min-height: 80vh;
+    bottom: 6px;
+    font-family: Rebo;
+    position: relative;
+    overflow: hidden;
+
+    .title1 {
+      font-size: clamp(40px, 15vw, 300px);
+      color: #eaf1ff;
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translate(-50%, 1%);
+
+      overflow: hidden;
+
+    }
+
+    p {
+      color: #c7d2fe;
+      font-size: 15px;
+      width: 350px;
+      position: absolute;
+      top: 350px;
+      left: 20px;
+    }
+
+    .con-img {
+      width: 100%;
+      max-width: 420px;
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+
+    }
+
+    .btn2 {
+      background: #ffffff;
+      color: #0b1b4d;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 25px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      position: absolute;
+      right: 100px;
+      top: 400px;
+      transition: .5s;
+      margin: 20px 20px;
+
+      &:hover {
+        transform: scale(1.08);
+        box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
+      }
+    }
+  }
+}
+
+/* نهاية القسم الثاني */
+/* بداية القسم الثالث */
+section {
+  border-radius: 30px;
+  min-height: auto;
+  margin: 0 auto;
+  width: 90%;
+  padding: 40px 10px;
+  background-color: #F2F5F9;
+  transform: translateY(-50px);
+
+  .img3 {
+    min-height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+    .card {
+      width: 250px;
+    }
+  }
+
+  .logo3 {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 6px;
+    padding: 10px;
+  }
+}
+
+/* نهاية القسم الثالث */
+/* بداية القسم الرابع */
+.main2 {
+  background-color: #F2F5F9;
+  border-radius: 30px;
+  min-height: 600px;
+  margin: 0 auto;
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  font-family: Rebo;
+  flex-wrap: wrap;
+
+  .article {
+    width: 400px;
+
+    h2 {
+      margin-bottom: 15px;
+    }
+
+    .solutions {
+      background: transparent;
+      padding: 10px;
+      border: 2px solid chocolate;
+      border-radius: 5px;
+      transform: translateY(-70px);
+    }
+
+    .button4 {
+      background-color: #0070FA;
+      border-radius: 50px;
+      border: none;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 10px;
+      font-weight: 700;
+      transition: .5s;
+
+      &:hover {
+        transition: .5s;
+        transform: scale(1.08);
+        box-shadow: 0 15px 30px rgba(38, 22, 175, 0.3);
+      }
+    }
+  }
+
+}
+
+/* نهاية القسم الرابع */
+/* بداية القسم الخامس */
+.main3 {
+  width: 90%;
+  margin: 30px auto;
+  background-color: #FFFFFF;
+  color: #16215B;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  font-family: Rebo;
+  font-weight: 600;
+
+  .tital3 {
+    width: 700px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+  }
+
+  .span3 {
+    vertical-align: middle;
+  }
+
+
+}
+
+/* نهاية القسم الخامس */
+/* بداية القسم السادس */
+@font-face {
+  font-family: Rebo2;
+  src: url();
+}
+
+.main6 {
+  margin: 0 auto;
+  width: 90%;
+  padding: 10px;
+  background-color: #FFFFFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+
+  span {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .steps-images {
+    flex: 1 1 400px;
+    display: flex;
+    flex-direction: column;
+    /* width: 100%;
+  max-width: 400px;
+  border-radius: 20px; */
+    gap: 20px;
+  }
+
+  .listT {
+    flex: 1 1 400px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    font-size: 20px;
+
+    .list1 {
+      width: 100%;
+      background-color: #93BDF7;
+      border-radius: 30px;
+      padding: 20px 15px;
+
+
+    }
+
+    .list2,
+    .list3,
+    .list4,
+    .list5,
+    .list6 {
+
+      width: 100%;
+      padding: 20px;
+      margin: 30px 0;
+      background-color: #F2F5F9;
+      border-radius: 30px;
+
+    }
+  }
+
+}
+
+/* نهاية االقسم السادس */
+/* بداية القسم السابع */
+
+.main7 {
+  margin: 0 auto;
+  width: 90%;
+  padding: 10px;
+  background-color: #F2F5F9;
+  border-radius: 30px;
+  font-family: Rebo;
+  transition: 0.5s;
+
+  .cardhero {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+  }
+
+  .titalhero {
+    text-align: center;
+    max-width: 600px;
+    margin: 10px auto;
+
+  }
+
+  .card1,
+  .card2,
+  .card3,
+  .card4,
+  .card5,
+  .card6 {
+    width: 250px;
+    padding: 30px;
+    margin: 20px;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    text-align: center;
+    border: black solid 2px;
+    position: relative;
+    transition: .5s;
+
+    &:hover {
+      background-color: #0070FA;
+      border: none;
+    }
+  }
+
+  .circle {
+    background-color: white;
+    color: black;
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    border: 3px #F2F5F9 solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-bottom: 20px;
+
+    &:hover {
+      background-color: #0070FA;
+      border: 3px #F2F5F9 solid;
+    }
+  }
+
+}
+
+/* بداية القسم الثامن */
+.main8 {
+  margin: 30px auto;
+  width: 90%;
+
+  .tital8 {
+    text-align: center;
+    margin: 20px;
+    font-weight: 600;
+  }
+
+  .carde1,
+  .carde2,
+  .carde3,
+  .carde4 {
+    width: 100%;
+    padding: 20px;
+    margin: 30px auto;
+    background-color: #F2F5F9;
+    border-radius: 30px;
+  }
+
+  span {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* نهاية الثامن */
+/* بداية التاسع */
+.ninthSection {
+  background-color: #0b1b4d;
+  width: 90%;
+  margin: auto;
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  padding: 20px;
+  color: #FFFFFF;
+  gap: 20px;
+
+  h4 {
+    color: rgb(20, 202, 20);
+    font-size: 20px;
+  }
+
+  .number1 {
+    position: relative;
+
+    .lobrand {
+      color: #3B92FC;
+      position: absolute;
+      top: -10px;
+      left: 60px;
+    }
+
+  }
+
+  p {
+    padding: 15px 0;
+  }
+
+  .endbton {
+    border-radius: 50px;
+    border: none;
+    background-color: #0070FA;
+    color: #F3F6FA;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: .5s;
+
+    &:hover {
+      transition: .5s;
+      transform: scale(1.08);
+      box-shadow: 0 10px 25px rgba(50, 15, 177, 0.3);
+    }
+  }
+}
+
+/* القسم الاول */
+@media (max-width: 950px) {
+  header .container nav {
+    display: none;
+  }
+
+  header .container .menu {
+    display: block;
+  }
+}
+
+/* خاصة بالقسم السابع */
+@media (max-width:600px) {
+
+  .titalhero h2 {
+    font-size: 22px;
+  }
+
+  .titalhero p {
+    font-size: 14px;
+  }
+
+}
+
+@media (max-width:900px) {
+  .main8 {
+    width: 85%;
+    padding: 18px;
+    font-size: 17px;
+  }
+}
+
+@media (max-width:600px) {
+  .main8 {
+    width: 95%;
+    padding: 15px;
+    font-size: 17px;
+    border-radius: 25px;
+  }
+
+}
+
+header .container .menu:hover .mobailnav {
+  display: block;
+}
+
+/* القسم السادس */
+@media (max-width: 900px) {
+  .main6 {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .steps-images,
+  .listT {
+    flex: 1 1 100%;
+  }
+
+  .steps-images img {
+    max-width: 100%;
+  }
+
+  .listT .list1,
+  .listT .list2,
+  .listT .list3,
+  .listT .list4,
+  .listT .list5,
+  .listT .list6 {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .listT span {
+    font-size: 14px;
+  }
+
+  .listT p {
+    font-size: 13px;
+  }
+}
+
+/* القسم الثامن */
+@media (max-width: 900px) {
+  .main8 {
+    width: 85%;
+    padding: 15px;
+  }
+
+  .main8 .carde1,
+  .main8 .carde2,
+  .main8 .carde3,
+  .main8 .carde4 {
+    max-width: 100%;
+    padding: 15px;
+    margin: 20px auto;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .main8 {
+    width: 95%;
+    padding: 10px;
+  }
+
+  .main8 .tital8 {
+    font-size: 18px;
+  }
+
+
+  .main8 .carde1 h3,
+  .main8 .carde2 h3,
+  .main8 .carde3 h3,
+  .main8 .carde4 h3 {
+    font-size: 16px;
+  }
+
+  .main8 .carde1 i,
+  .main8 .carde2 i,
+  .main8 .carde3 i,
+  .main8 .carde4 i {
+    margin-top: 10px;
+  }
+}
+
+/* خاص بالقسم الثاني */
+@media(max-width:600px) {
+  main .container p {
+    position: static;
+    margin-top: 70px;
+    width: 90%;
+  }
+}
+
+/* تعديل زر القسم الثاني عند شاشات صغيرة */
+@media (max-width: 600px) {
+  main .container .btn2 {
+    position: static;
+    display: block;
+    margin: 20px auto;
+    transform: none;
+  }
+}
